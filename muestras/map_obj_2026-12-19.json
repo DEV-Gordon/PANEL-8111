@@ -1,0 +1,1624 @@
+[
+ {
+  "type": "point_of_interest",
+  "color": "#fa0C00",
+  "color[]": [
+   250,
+   12,
+   0
+  ],
+  "blink": 0,
+  "icon": "point_of_interest",
+  "icon_bg": "none",
+  "x": 0.209542,
+  "y": 0.280968
+ },
+ {
+  "type": "airfield",
+  "color": "#174DFF",
+  "color[]": [
+   23,
+   77,
+   255
+  ],
+  "blink": 0,
+  "icon": "none",
+  "icon_bg": "none",
+  "sx": 0.446437,
+  "sy": 0.09008,
+  "ex": 0.440424,
+  "ey": 0.113742
+ },
+ {
+  "type": "airfield",
+  "color": "#fa0C00",
+  "color[]": [
+   250,
+   12,
+   0
+  ],
+  "blink": 0,
+  "icon": "none",
+  "icon_bg": "none",
+  "sx": 0.433948,
+  "sy": 0.891193,
+  "ex": 0.436743,
+  "ey": 0.866939
+ },
+ {
+  "type": "airfield",
+  "color": "#174DFF",
+  "color[]": [
+   23,
+   77,
+   255
+  ],
+  "blink": 0,
+  "icon": "none",
+  "icon_bg": "none",
+  "sx": 0.191485,
+  "sy": 0.266115,
+  "ex": 0.210389,
+  "ey": 0.281565
+ },
+ {
+  "type": "airfield",
+  "color": "#fa0C00",
+  "color[]": [
+   250,
+   12,
+   0
+  ],
+  "blink": 0,
+  "icon": "none",
+  "icon_bg": "none",
+  "sx": 0.684755,
+  "sy": 0.737619,
+  "ex": 0.687551,
+  "ey": 0.713365
+ },
+ {
+  "type": "aircraft",
+  "color": "#174DFF",
+  "color[]": [
+   23,
+   77,
+   255
+  ],
+  "blink": 0,
+  "icon": "Fighter",
+  "icon_bg": "none",
+  "x": 0.437129,
+  "y": 0.494563,
+  "dx": 0.991294,
+  "dy": 0.131668
+ },
+ {
+  "type": "aircraft",
+  "color": "#174DFF",
+  "color[]": [
+   23,
+   77,
+   255
+  ],
+  "blink": 0,
+  "icon": "Fighter",
+  "icon_bg": "none",
+  "x": 0.246104,
+  "y": 0.311596,
+  "dx": -0.727426,
+  "dy": -0.686186
+ },
+ {
+  "type": "aircraft",
+  "color": "#faC81E",
+  "color[]": [
+   250,
+   200,
+   30
+  ],
+  "blink": 0,
+  "icon": "Player",
+  "icon_bg": "none",
+  "x": 0.239056,
+  "y": 0.303873,
+  "dx": -0.796538,
+  "dy": -0.604588
+ },
+ {
+  "type": "aircraft",
+  "color": "#174DFF",
+  "color[]": [
+   23,
+   77,
+   255
+  ],
+  "blink": 0,
+  "icon": "Fighter",
+  "icon_bg": "none",
+  "x": 0.292521,
+  "y": 0.335873,
+  "dx": 0.109844,
+  "dy": -0.993949
+ },
+ {
+  "type": "aircraft",
+  "color": "#174DFF",
+  "color[]": [
+   23,
+   77,
+   255
+  ],
+  "blink": 0,
+  "icon": "Assault",
+  "icon_bg": "none",
+  "x": 0.397723,
+  "y": 0.540099,
+  "dx": 0.959498,
+  "dy": 0.281716
+ },
+ {
+  "type": "aircraft",
+  "color": "#174DFF",
+  "color[]": [
+   23,
+   77,
+   255
+  ],
+  "blink": 0,
+  "icon": "Assault",
+  "icon_bg": "none",
+  "x": 0.205664,
+  "y": 0.362571,
+  "dx": 0.069281,
+  "dy": 0.997597
+ },
+ {
+  "type": "aircraft",
+  "color": "#174DFF",
+  "color[]": [
+   23,
+   77,
+   255
+  ],
+  "blink": 0,
+  "icon": "Fighter",
+  "icon_bg": "none",
+  "x": 0.222024,
+  "y": 0.289731,
+  "dx": -0.95808,
+  "dy": -0.286502
+ },
+ {
+  "type": "aircraft",
+  "color": "#174DFF",
+  "color[]": [
+   23,
+   77,
+   255
+  ],
+  "blink": 0,
+  "icon": "Fighter",
+  "icon_bg": "none",
+  "x": 0.325201,
+  "y": 0.044349,
+  "dx": -0.335749,
+  "dy": -0.941952
+ },
+ {
+  "type": "aircraft",
+  "color": "#39D921",
+  "color[]": [
+   57,
+   217,
+   33
+  ],
+  "blink": 0,
+  "icon": "Assault",
+  "icon_bg": "none",
+  "x": 0.264469,
+  "y": 0.335901,
+  "dx": -0.305643,
+  "dy": -0.952146
+ },
+ {
+  "type": "aircraft",
+  "color": "#fa0C00",
+  "color[]": [
+   250,
+   12,
+   0
+  ],
+  "blink": 0,
+  "icon": "Fighter",
+  "icon_bg": "none",
+  "x": 0.257193,
+  "y": 0.3106,
+  "dx": -0.031736,
+  "dy": -0.999496
+ },
+ {
+  "type": "aircraft",
+  "color": "#043FFF",
+  "color[]": [
+   4,
+   63,
+   255
+  ],
+  "blink": 1,
+  "icon": "Assault",
+  "icon_bg": "none",
+  "x": 0.470954,
+  "y": 0.592537,
+  "dx": 0.438319,
+  "dy": 0.89882
+ },
+ {
+  "type": "aircraft",
+  "color": "#043FFF",
+  "color[]": [
+   4,
+   63,
+   255
+  ],
+  "blink": 1,
+  "icon": "Assault",
+  "icon_bg": "none",
+  "x": 0.152983,
+  "y": 0.644389,
+  "dx": -0.426635,
+  "dy": -0.904424
+ },
+ {
+  "type": "aircraft",
+  "color": "#043FFF",
+  "color[]": [
+   4,
+   63,
+   255
+  ],
+  "blink": 1,
+  "icon": "Assault",
+  "icon_bg": "none",
+  "x": 0.153215,
+  "y": 0.644077,
+  "dx": -0.454175,
+  "dy": -0.890912
+ },
+ {
+  "type": "aircraft",
+  "color": "#043FFF",
+  "color[]": [
+   4,
+   63,
+   255
+  ],
+  "blink": 1,
+  "icon": "Assault",
+  "icon_bg": "none",
+  "x": 0.153766,
+  "y": 0.641193,
+  "dx": -0.418129,
+  "dy": -0.908388
+ },
+ {
+  "type": "aircraft",
+  "color": "#043FFF",
+  "color[]": [
+   4,
+   63,
+   255
+  ],
+  "blink": 1,
+  "icon": "Assault",
+  "icon_bg": "none",
+  "x": 0.152056,
+  "y": 0.640894,
+  "dx": -0.377433,
+  "dy": -0.926037
+ },
+ {
+  "type": "aircraft",
+  "color": "#043FFF",
+  "color[]": [
+   4,
+   63,
+   255
+  ],
+  "blink": 1,
+  "icon": "Assault",
+  "icon_bg": "none",
+  "x": 0.152372,
+  "y": 0.640636,
+  "dx": -0.380222,
+  "dy": -0.924895
+ },
+ {
+  "type": "aircraft",
+  "color": "#043FFF",
+  "color[]": [
+   4,
+   63,
+   255
+  ],
+  "blink": 1,
+  "icon": "Assault",
+  "icon_bg": "none",
+  "x": 0.153036,
+  "y": 0.638817,
+  "dx": -0.387638,
+  "dy": -0.921812
+ },
+ {
+  "type": "aircraft",
+  "color": "#f00C00",
+  "color[]": [
+   240,
+   12,
+   0
+  ],
+  "blink": 1,
+  "icon": "Fighter",
+  "icon_bg": "none",
+  "x": 0.565167,
+  "y": 0.359478,
+  "dx": -0.096523,
+  "dy": 0.995331
+ },
+ {
+  "type": "aircraft",
+  "color": "#f00C00",
+  "color[]": [
+   240,
+   12,
+   0
+  ],
+  "blink": 1,
+  "icon": "Fighter",
+  "icon_bg": "none",
+  "x": 0.296287,
+  "y": 0.292419,
+  "dx": 0.127102,
+  "dy": -0.99189
+ },
+ {
+  "type": "aircraft",
+  "color": "#f00C00",
+  "color[]": [
+   240,
+   12,
+   0
+  ],
+  "blink": 1,
+  "icon": "Fighter",
+  "icon_bg": "none",
+  "x": 0.564768,
+  "y": 0.36011,
+  "dx": -0.131916,
+  "dy": 0.991261
+ },
+ {
+  "type": "aircraft",
+  "color": "#f00C00",
+  "color[]": [
+   240,
+   12,
+   0
+  ],
+  "blink": 1,
+  "icon": "Fighter",
+  "icon_bg": "none",
+  "x": 0.565459,
+  "y": 0.361489,
+  "dx": -0.090442,
+  "dy": 0.995902
+ },
+ {
+  "type": "aircraft",
+  "color": "#f00C00",
+  "color[]": [
+   240,
+   12,
+   0
+  ],
+  "blink": 1,
+  "icon": "Fighter",
+  "icon_bg": "none",
+  "x": 0.5651,
+  "y": 0.36215,
+  "dx": -0.0897,
+  "dy": 0.995969
+ },
+ {
+  "type": "aircraft",
+  "color": "#043FFF",
+  "color[]": [
+   4,
+   63,
+   255
+  ],
+  "blink": 1,
+  "icon": "Assault",
+  "icon_bg": "none",
+  "x": 0.497256,
+  "y": 0.635302,
+  "dx": -0.483953,
+  "dy": 0.875094
+ },
+ {
+  "type": "aircraft",
+  "color": "#043FFF",
+  "color[]": [
+   4,
+   63,
+   255
+  ],
+  "blink": 1,
+  "icon": "Assault",
+  "icon_bg": "none",
+  "x": 0.496737,
+  "y": 0.635101,
+  "dx": -0.483948,
+  "dy": 0.875097
+ },
+ {
+  "type": "aircraft",
+  "color": "#043FFF",
+  "color[]": [
+   4,
+   63,
+   255
+  ],
+  "blink": 1,
+  "icon": "Assault",
+  "icon_bg": "none",
+  "x": 0.496594,
+  "y": 0.635921,
+  "dx": -0.483952,
+  "dy": 0.875095
+ },
+ {
+  "type": "aircraft",
+  "color": "#043FFF",
+  "color[]": [
+   4,
+   63,
+   255
+  ],
+  "blink": 1,
+  "icon": "Assault",
+  "icon_bg": "none",
+  "x": 0.496591,
+  "y": 0.638209,
+  "dx": -0.483951,
+  "dy": 0.875095
+ },
+ {
+  "type": "aircraft",
+  "color": "#043FFF",
+  "color[]": [
+   4,
+   63,
+   255
+  ],
+  "blink": 1,
+  "icon": "Assault",
+  "icon_bg": "none",
+  "x": 0.496094,
+  "y": 0.637954,
+  "dx": -0.483951,
+  "dy": 0.875095
+ },
+ {
+  "type": "aircraft",
+  "color": "#043FFF",
+  "color[]": [
+   4,
+   63,
+   255
+  ],
+  "blink": 1,
+  "icon": "Assault",
+  "icon_bg": "none",
+  "x": 0.495931,
+  "y": 0.638809,
+  "dx": -0.483948,
+  "dy": 0.875097
+ },
+ {
+  "type": "aircraft",
+  "color": "#f00C00",
+  "color[]": [
+   240,
+   12,
+   0
+  ],
+  "blink": 1,
+  "icon": "Fighter",
+  "icon_bg": "none",
+  "x": 0.296134,
+  "y": 0.296461,
+  "dx": 0.127101,
+  "dy": -0.99189
+ },
+ {
+  "type": "aircraft",
+  "color": "#f00C00",
+  "color[]": [
+   240,
+   12,
+   0
+  ],
+  "blink": 1,
+  "icon": "Fighter",
+  "icon_bg": "none",
+  "x": 0.296449,
+  "y": 0.296552,
+  "dx": 0.127102,
+  "dy": -0.99189
+ },
+ {
+  "type": "aircraft",
+  "color": "#f00C00",
+  "color[]": [
+   240,
+   12,
+   0
+  ],
+  "blink": 1,
+  "icon": "Fighter",
+  "icon_bg": "none",
+  "x": 0.296498,
+  "y": 0.294726,
+  "dx": 0.127102,
+  "dy": -0.99189
+ },
+ {
+  "type": "aircraft",
+  "color": "#f00C00",
+  "color[]": [
+   240,
+   12,
+   0
+  ],
+  "blink": 1,
+  "icon": "Fighter",
+  "icon_bg": "none",
+  "x": 0.296113,
+  "y": 0.292628,
+  "dx": 0.127103,
+  "dy": -0.99189
+ },
+ {
+  "type": "aircraft",
+  "color": "#f00C00",
+  "color[]": [
+   240,
+   12,
+   0
+  ],
+  "blink": 1,
+  "icon": "Fighter",
+  "icon_bg": "none",
+  "x": 0.296448,
+  "y": 0.292626,
+  "dx": 0.127102,
+  "dy": -0.99189
+ },
+ {
+  "type": "ground_model",
+  "color": "#f00C00",
+  "color[]": [
+   240,
+   12,
+   0
+  ],
+  "blink": 1,
+  "icon": "SPAA",
+  "icon_bg": "none",
+  "x": 0.35995,
+  "y": 0.875334
+ },
+ {
+  "type": "ground_model",
+  "color": "#043FFF",
+  "color[]": [
+   4,
+   63,
+   255
+  ],
+  "blink": 1,
+  "icon": "Wheeled",
+  "icon_bg": "none",
+  "x": 0.312621,
+  "y": 0.103247
+ },
+ {
+  "type": "ground_model",
+  "color": "#f00C00",
+  "color[]": [
+   240,
+   12,
+   0
+  ],
+  "blink": 1,
+  "icon": "SPAA",
+  "icon_bg": "none",
+  "x": 0.359136,
+  "y": 0.874955
+ },
+ {
+  "type": "ground_model",
+  "color": "#043FFF",
+  "color[]": [
+   4,
+   63,
+   255
+  ],
+  "blink": 1,
+  "icon": "LightTank",
+  "icon_bg": "none",
+  "x": 0.311106,
+  "y": 0.101319
+ },
+ {
+  "type": "ground_model",
+  "color": "#043FFF",
+  "color[]": [
+   4,
+   63,
+   255
+  ],
+  "blink": 1,
+  "icon": "MediumTank",
+  "icon_bg": "none",
+  "x": 0.523542,
+  "y": 0.594128
+ },
+ {
+  "type": "ground_model",
+  "color": "#043FFF",
+  "color[]": [
+   4,
+   63,
+   255
+  ],
+  "blink": 1,
+  "icon": "Wheeled",
+  "icon_bg": "none",
+  "x": 0.31107,
+  "y": 0.100813
+ },
+ {
+  "type": "ground_model",
+  "color": "#043FFF",
+  "color[]": [
+   4,
+   63,
+   255
+  ],
+  "blink": 1,
+  "icon": "Wheeled",
+  "icon_bg": "none",
+  "x": 0.311501,
+  "y": 0.102209
+ },
+ {
+  "type": "ground_model",
+  "color": "#f00C00",
+  "color[]": [
+   240,
+   12,
+   0
+  ],
+  "blink": 1,
+  "icon": "IFV",
+  "icon_bg": "none",
+  "x": 0.359591,
+  "y": 0.875177
+ },
+ {
+  "type": "ground_model",
+  "color": "#043FFF",
+  "color[]": [
+   4,
+   63,
+   255
+  ],
+  "blink": 1,
+  "icon": "LightTank",
+  "icon_bg": "none",
+  "x": 0.311882,
+  "y": 0.10258
+ },
+ {
+  "type": "ground_model",
+  "color": "#043FFF",
+  "color[]": [
+   4,
+   63,
+   255
+  ],
+  "blink": 1,
+  "icon": "LightTank",
+  "icon_bg": "none",
+  "x": 0.311095,
+  "y": 0.099903
+ },
+ {
+  "type": "ground_model",
+  "color": "#043FFF",
+  "color[]": [
+   4,
+   63,
+   255
+  ],
+  "blink": 1,
+  "icon": "SPAA",
+  "icon_bg": "none",
+  "x": 0.311776,
+  "y": 0.105447
+ },
+ {
+  "type": "ground_model",
+  "color": "#f00C00",
+  "color[]": [
+   240,
+   12,
+   0
+  ],
+  "blink": 1,
+  "icon": "MediumTank",
+  "icon_bg": "none",
+  "x": 0.358149,
+  "y": 0.874187
+ },
+ {
+  "type": "ground_model",
+  "color": "#043FFF",
+  "color[]": [
+   4,
+   63,
+   255
+  ],
+  "blink": 1,
+  "icon": "LightTank",
+  "icon_bg": "none",
+  "x": 0.312847,
+  "y": 0.103668
+ },
+ {
+  "type": "ground_model",
+  "color": "#f00C00",
+  "color[]": [
+   240,
+   12,
+   0
+  ],
+  "blink": 1,
+  "icon": "MediumTank",
+  "icon_bg": "none",
+  "x": 0.357861,
+  "y": 0.873098
+ },
+ {
+  "type": "ground_model",
+  "color": "#043FFF",
+  "color[]": [
+   4,
+   63,
+   255
+  ],
+  "blink": 1,
+  "icon": "SPAA",
+  "icon_bg": "none",
+  "x": 0.312192,
+  "y": 0.104984
+ },
+ {
+  "type": "ground_model",
+  "color": "#f00C00",
+  "color[]": [
+   240,
+   12,
+   0
+  ],
+  "blink": 1,
+  "icon": "IFV",
+  "icon_bg": "none",
+  "x": 0.357899,
+  "y": 0.873582
+ },
+ {
+  "type": "ground_model",
+  "color": "#043FFF",
+  "color[]": [
+   4,
+   63,
+   255
+  ],
+  "blink": 1,
+  "icon": "Wheeled",
+  "icon_bg": "none",
+  "x": 0.312521,
+  "y": 0.10461
+ },
+ {
+  "type": "ground_model",
+  "color": "#f00C00",
+  "color[]": [
+   240,
+   12,
+   0
+  ],
+  "blink": 1,
+  "icon": "SPAA",
+  "icon_bg": "none",
+  "x": 0.358432,
+  "y": 0.874494
+ },
+ {
+  "type": "ground_model",
+  "color": "#043FFF",
+  "color[]": [
+   4,
+   63,
+   255
+  ],
+  "blink": 1,
+  "icon": "Wheeled",
+  "icon_bg": "none",
+  "x": 0.311346,
+  "y": 0.106071
+ },
+ {
+  "type": "ground_model",
+  "color": "#043FFF",
+  "color[]": [
+   4,
+   63,
+   255
+  ],
+  "blink": 1,
+  "icon": "MediumTank",
+  "icon_bg": "none",
+  "x": 0.52603,
+  "y": 0.597069
+ },
+ {
+  "type": "ground_model",
+  "color": "#043FFF",
+  "color[]": [
+   4,
+   63,
+   255
+  ],
+  "blink": 1,
+  "icon": "MediumTank",
+  "icon_bg": "none",
+  "x": 0.526651,
+  "y": 0.596018
+ },
+ {
+  "type": "ground_model",
+  "color": "#043FFF",
+  "color[]": [
+   4,
+   63,
+   255
+  ],
+  "blink": 1,
+  "icon": "MediumTank",
+  "icon_bg": "none",
+  "x": 0.527208,
+  "y": 0.595547
+ },
+ {
+  "type": "ground_model",
+  "color": "#043FFF",
+  "color[]": [
+   4,
+   63,
+   255
+  ],
+  "blink": 1,
+  "icon": "MediumTank",
+  "icon_bg": "none",
+  "x": 0.523262,
+  "y": 0.594935
+ },
+ {
+  "type": "ground_model",
+  "color": "#043FFF",
+  "color[]": [
+   4,
+   63,
+   255
+  ],
+  "blink": 1,
+  "icon": "LightTank",
+  "icon_bg": "none",
+  "x": 0.526993,
+  "y": 0.595777
+ },
+ {
+  "type": "ground_model",
+  "color": "#043FFF",
+  "color[]": [
+   4,
+   63,
+   255
+  ],
+  "blink": 1,
+  "icon": "LightTank",
+  "icon_bg": "none",
+  "x": 0.526063,
+  "y": 0.596962
+ },
+ {
+  "type": "ground_model",
+  "color": "#043FFF",
+  "color[]": [
+   4,
+   63,
+   255
+  ],
+  "blink": 1,
+  "icon": "LightTank",
+  "icon_bg": "none",
+  "x": 0.527886,
+  "y": 0.595883
+ },
+ {
+  "type": "ground_model",
+  "color": "#043FFF",
+  "color[]": [
+   4,
+   63,
+   255
+  ],
+  "blink": 1,
+  "icon": "LightTank",
+  "icon_bg": "none",
+  "x": 0.524364,
+  "y": 0.595318
+ },
+ {
+  "type": "ground_model",
+  "color": "#f00C00",
+  "color[]": [
+   240,
+   12,
+   0
+  ],
+  "blink": 1,
+  "icon": "SPAA",
+  "icon_bg": "none",
+  "x": 0.518234,
+  "y": 0.604257
+ },
+ {
+  "type": "ground_model",
+  "color": "#f00C00",
+  "color[]": [
+   240,
+   12,
+   0
+  ],
+  "blink": 1,
+  "icon": "SPAA",
+  "icon_bg": "none",
+  "x": 0.522095,
+  "y": 0.606841
+ },
+ {
+  "type": "ground_model",
+  "color": "#043FFF",
+  "color[]": [
+   4,
+   63,
+   255
+  ],
+  "blink": 1,
+  "icon": "LightTank",
+  "icon_bg": "none",
+  "x": 0.526619,
+  "y": 0.59739
+ },
+ {
+  "type": "ground_model",
+  "color": "#043FFF",
+  "color[]": [
+   4,
+   63,
+   255
+  ],
+  "blink": 1,
+  "icon": "LightTank",
+  "icon_bg": "none",
+  "x": 0.523293,
+  "y": 0.595921
+ },
+ {
+  "type": "ground_model",
+  "color": "#f00C00",
+  "color[]": [
+   240,
+   12,
+   0
+  ],
+  "blink": 1,
+  "icon": "SPAA",
+  "icon_bg": "none",
+  "x": 0.517072,
+  "y": 0.604188
+ },
+ {
+  "type": "ground_model",
+  "color": "#f00C00",
+  "color[]": [
+   240,
+   12,
+   0
+  ],
+  "blink": 1,
+  "icon": "SPAA",
+  "icon_bg": "none",
+  "x": 0.522206,
+  "y": 0.607053
+ },
+ {
+  "type": "ground_model",
+  "color": "#f00C00",
+  "color[]": [
+   240,
+   12,
+   0
+  ],
+  "blink": 1,
+  "icon": "SPAA",
+  "icon_bg": "none",
+  "x": 0.522319,
+  "y": 0.60729
+ },
+ {
+  "type": "ground_model",
+  "color": "#043FFF",
+  "color[]": [
+   4,
+   63,
+   255
+  ],
+  "blink": 1,
+  "icon": "SPAA",
+  "icon_bg": "none",
+  "x": 0.524475,
+  "y": 0.596001
+ },
+ {
+  "type": "ground_model",
+  "color": "#f00C00",
+  "color[]": [
+   240,
+   12,
+   0
+  ],
+  "blink": 1,
+  "icon": "MediumTank",
+  "icon_bg": "none",
+  "x": 0.518296,
+  "y": 0.605436
+ },
+ {
+  "type": "ground_model",
+  "color": "#f00C00",
+  "color[]": [
+   240,
+   12,
+   0
+  ],
+  "blink": 1,
+  "icon": "MediumTank",
+  "icon_bg": "none",
+  "x": 0.518323,
+  "y": 0.605208
+ },
+ {
+  "type": "ground_model",
+  "color": "#f00C00",
+  "color[]": [
+   240,
+   12,
+   0
+  ],
+  "blink": 1,
+  "icon": "MediumTank",
+  "icon_bg": "none",
+  "x": 0.520423,
+  "y": 0.605745
+ },
+ {
+  "type": "ground_model",
+  "color": "#f00C00",
+  "color[]": [
+   240,
+   12,
+   0
+  ],
+  "blink": 1,
+  "icon": "MediumTank",
+  "icon_bg": "none",
+  "x": 0.518965,
+  "y": 0.605234
+ },
+ {
+  "type": "ground_model",
+  "color": "#f00C00",
+  "color[]": [
+   240,
+   12,
+   0
+  ],
+  "blink": 1,
+  "icon": "MediumTank",
+  "icon_bg": "none",
+  "x": 0.521867,
+  "y": 0.606839
+ },
+ {
+  "type": "ground_model",
+  "color": "#f00C00",
+  "color[]": [
+   240,
+   12,
+   0
+  ],
+  "blink": 1,
+  "icon": "Ground",
+  "icon_bg": "none",
+  "x": 0.51748,
+  "y": 0.604121
+ },
+ {
+  "type": "ground_model",
+  "color": "#f00C00",
+  "color[]": [
+   240,
+   12,
+   0
+  ],
+  "blink": 1,
+  "icon": "Ground",
+  "icon_bg": "none",
+  "x": 0.522356,
+  "y": 0.606838
+ },
+ {
+  "type": "ground_model",
+  "color": "#f00C00",
+  "color[]": [
+   240,
+   12,
+   0
+  ],
+  "blink": 1,
+  "icon": "Ground",
+  "icon_bg": "none",
+  "x": 0.518175,
+  "y": 0.606055
+ },
+ {
+  "type": "ground_model",
+  "color": "#f00C00",
+  "color[]": [
+   240,
+   12,
+   0
+  ],
+  "blink": 1,
+  "icon": "Ground",
+  "icon_bg": "none",
+  "x": 0.52182,
+  "y": 0.606938
+ },
+ {
+  "type": "ground_model",
+  "color": "#f00C00",
+  "color[]": [
+   240,
+   12,
+   0
+  ],
+  "blink": 1,
+  "icon": "Ground",
+  "icon_bg": "none",
+  "x": 0.519039,
+  "y": 0.604515
+ },
+ {
+  "type": "ground_model",
+  "color": "#f00C00",
+  "color[]": [
+   240,
+   12,
+   0
+  ],
+  "blink": 1,
+  "icon": "Ground",
+  "icon_bg": "none",
+  "x": 0.518111,
+  "y": 0.606237
+ },
+ {
+  "type": "ground_model",
+  "color": "#f00C00",
+  "color[]": [
+   240,
+   12,
+   0
+  ],
+  "blink": 1,
+  "icon": "Ground",
+  "icon_bg": "none",
+  "x": 0.521582,
+  "y": 0.607519
+ },
+ {
+  "type": "ground_model",
+  "color": "#f00C00",
+  "color[]": [
+   240,
+   12,
+   0
+  ],
+  "blink": 1,
+  "icon": "Ground",
+  "icon_bg": "none",
+  "x": 0.520149,
+  "y": 0.605574
+ },
+ {
+  "type": "ground_model",
+  "color": "#f00C00",
+  "color[]": [
+   240,
+   12,
+   0
+  ],
+  "blink": 1,
+  "icon": "Ground",
+  "icon_bg": "none",
+  "x": 0.518128,
+  "y": 0.603842
+ },
+ {
+  "type": "ground_model",
+  "color": "#f00C00",
+  "color[]": [
+   240,
+   12,
+   0
+  ],
+  "blink": 1,
+  "icon": "Ground",
+  "icon_bg": "none",
+  "x": 0.516169,
+  "y": 0.604716
+ },
+ {
+  "type": "ground_model",
+  "color": "#043FFF",
+  "color[]": [
+   4,
+   63,
+   255
+  ],
+  "blink": 1,
+  "icon": "SPAA",
+  "icon_bg": "none",
+  "x": 0.523853,
+  "y": 0.594914
+ },
+ {
+  "type": "ground_model",
+  "color": "#043FFF",
+  "color[]": [
+   4,
+   63,
+   255
+  ],
+  "blink": 1,
+  "icon": "SPAA",
+  "icon_bg": "none",
+  "x": 0.526451,
+  "y": 0.595448
+ },
+ {
+  "type": "ground_model",
+  "color": "#043FFF",
+  "color[]": [
+   4,
+   63,
+   255
+  ],
+  "blink": 1,
+  "icon": "LightTank",
+  "icon_bg": "none",
+  "x": 0.524221,
+  "y": 0.595046
+ },
+ {
+  "type": "ground_model",
+  "color": "#f00C00",
+  "color[]": [
+   240,
+   12,
+   0
+  ],
+  "blink": 1,
+  "icon": "SPAA",
+  "icon_bg": "none",
+  "x": 0.358744,
+  "y": 0.874727
+ },
+ {
+  "type": "ground_model",
+  "color": "#043FFF",
+  "color[]": [
+   4,
+   63,
+   255
+  ],
+  "blink": 1,
+  "icon": "SPAA",
+  "icon_bg": "none",
+  "x": 0.527395,
+  "y": 0.595966
+ },
+ {
+  "type": "ground_model",
+  "color": "#043FFF",
+  "color[]": [
+   4,
+   63,
+   255
+  ],
+  "blink": 1,
+  "icon": "LightTank",
+  "icon_bg": "none",
+  "x": 0.311663,
+  "y": 0.097723
+ },
+ {
+  "type": "ground_model",
+  "color": "#043FFF",
+  "color[]": [
+   4,
+   63,
+   255
+  ],
+  "blink": 1,
+  "icon": "MediumTank",
+  "icon_bg": "none",
+  "x": 0.311798,
+  "y": 0.097459
+ },
+ {
+  "type": "ground_model",
+  "color": "#043FFF",
+  "color[]": [
+   4,
+   63,
+   255
+  ],
+  "blink": 1,
+  "icon": "SPAA",
+  "icon_bg": "none",
+  "x": 0.311467,
+  "y": 0.09809
+ },
+ {
+  "type": "ground_model",
+  "color": "#043FFF",
+  "color[]": [
+   4,
+   63,
+   255
+  ],
+  "blink": 1,
+  "icon": "SPAA",
+  "icon_bg": "none",
+  "x": 0.311619,
+  "y": 0.097707
+ },
+ {
+  "type": "ground_model",
+  "color": "#043FFF",
+  "color[]": [
+   4,
+   63,
+   255
+  ],
+  "blink": 1,
+  "icon": "LightTank",
+  "icon_bg": "none",
+  "x": 0.311848,
+  "y": 0.097322
+ },
+ {
+  "type": "ground_model",
+  "color": "#043FFF",
+  "color[]": [
+   4,
+   63,
+   255
+  ],
+  "blink": 1,
+  "icon": "MediumTank",
+  "icon_bg": "none",
+  "x": 0.312091,
+  "y": 0.097134
+ },
+ {
+  "type": "ground_model",
+  "color": "#043FFF",
+  "color[]": [
+   4,
+   63,
+   255
+  ],
+  "blink": 1,
+  "icon": "SPAA",
+  "icon_bg": "none",
+  "x": 0.312789,
+  "y": 0.096784
+ },
+ {
+  "type": "bombing_point",
+  "color": "#fa0C00",
+  "color[]": [
+   250,
+   12,
+   0
+  ],
+  "blink": 0,
+  "icon": "bombing_point",
+  "icon_bg": "none",
+  "x": 0.711506,
+  "y": 0.633157
+ },
+ {
+  "type": "defending_point",
+  "color": "#174DFF",
+  "color[]": [
+   23,
+   77,
+   255
+  ],
+  "blink": 0,
+  "icon": "defending_point",
+  "icon_bg": "none",
+  "x": 0.407819,
+  "y": 0.281949
+ },
+ {
+  "type": "defending_point",
+  "color": "#174DFF",
+  "color[]": [
+   23,
+   77,
+   255
+  ],
+  "blink": 0,
+  "icon": "defending_point",
+  "icon_bg": "none",
+  "x": 0.592464,
+  "y": 0.325095
+ },
+ {
+  "type": "defending_point",
+  "color": "#174DFF",
+  "color[]": [
+   23,
+   77,
+   255
+  ],
+  "blink": 0,
+  "icon": "defending_point",
+  "icon_bg": "none",
+  "x": 0.693638,
+  "y": 0.170374
+ },
+ {
+  "type": "defending_point",
+  "color": "#174DFF",
+  "color[]": [
+   23,
+   77,
+   255
+  ],
+  "blink": 0,
+  "icon": "defending_point",
+  "icon_bg": "none",
+  "x": 0.434344,
+  "y": 0.411204
+ },
+ {
+  "type": "defending_point",
+  "color": "#174DFF",
+  "color[]": [
+   23,
+   77,
+   255
+  ],
+  "blink": 0,
+  "icon": "defending_point",
+  "icon_bg": "none",
+  "x": 0.123734,
+  "y": 0.389172
+ },
+ {
+  "type": "respawn_base_fighter",
+  "color": "#174DFF",
+  "color[]": [
+   23,
+   77,
+   255
+  ],
+  "blink": 0,
+  "icon": "respawn_base_fighter",
+  "icon_bg": "none",
+  "x": 0.444556,
+  "y": 0.086812,
+  "dx": -15.9881,
+  "dy": 98.7136
+ },
+ {
+  "type": "respawn_base_fighter",
+  "color": "#fa0C00",
+  "color[]": [
+   250,
+   12,
+   0
+  ],
+  "blink": 0,
+  "icon": "respawn_base_fighter",
+  "icon_bg": "none",
+  "x": 0.435873,
+  "y": 0.895725,
+  "dx": 14.7809,
+  "dy": -98.901604
+ },
+ {
+  "type": "respawn_base_bomber",
+  "color": "#174DFF",
+  "color[]": [
+   23,
+   77,
+   255
+  ],
+  "blink": 0,
+  "icon": "respawn_base_bomber",
+  "icon_bg": "none",
+  "x": 0.445759,
+  "y": 0.079372,
+  "dx": -15.9881,
+  "dy": 98.7136
+ },
+ {
+  "type": "respawn_base_bomber",
+  "color": "#fa0C00",
+  "color[]": [
+   250,
+   12,
+   0
+  ],
+  "blink": 0,
+  "icon": "respawn_base_bomber",
+  "icon_bg": "none",
+  "x": 0.434761,
+  "y": 0.903178,
+  "dx": 14.7809,
+  "dy": -98.901604
+ }
+]

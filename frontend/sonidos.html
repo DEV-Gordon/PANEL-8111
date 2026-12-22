@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Panel 8111 · sonidos</title>
+<!-- Página de prueba: escuchar en la tablet las propuestas de sonido antes de pasarlas al panel. Todo sintetizado (Web Audio), sin archivos. -->
+<style>
+body{margin:0;padding:18px;background:#0c0d0c;color:#c9ccd0;font:14px/1.4 ui-monospace,monospace}
+h1{font-size:16px;color:#7dff4e;margin:0 0 4px}h2{font-size:13px;color:#4fb23a;margin:18px 0 8px;border-bottom:1px solid #2c2f31;padding-bottom:4px}
+p{margin:0 0 10px;color:#8a8f86}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
+button{appearance:none;border:0;border-radius:6px;padding:12px;text-align:left;cursor:pointer;color:#1d1f1b;font:700 13px ui-monospace,monospace;
+ background:linear-gradient(#cdd0c9,#a9ada4 60%,#8d9188);box-shadow:0 0 0 2px #0b0c0b,0 0 0 3px #45483f,0 2px 0 #0a0b0a}
+button:active{transform:translateY(2px)}button small{display:block;font-weight:400;color:#3a3d36;margin-top:3px}
+</style></head><body>
+<h1>SONIDOS DEL PANEL</h1>
+<p>Los que usa el panel ahora (elegidos el 20 dic 2026). Toca para oírlos. Las voces salen de frontend/voz/; si falta un archivo, suena la voz sintética.</p>
+<h2>BOTONES Y MANDOS</h2><div class="g" id="mec"></div>
+<h2>RESPUESTA DEL JUEGO</h2><div class="g" id="key"></div>
+<h2>AVISOS (tono + voz, como en el panel)</h2><div class="g" id="warn"></div>
+<h2>CONEXIÓN</h2><div class="g" id="con"></div>
+<h2>ARCHIVOS EN voz/ SIN USO</h2><div class="g" id="sin"></div>
+<script>
+let A;const ac=()=>{A=A||new (window.AudioContext||window.webkitAudioContext)();if(A.state==='suspended')A.resume();return A};
+// mismas fórmulas que SFX en js/controles.js
+function tone(f,t,d,v,type='sine',lp=2500,f2){const a=ac(),o=a.createOscillator(),g=a.createGain(),fl=a.createBiquadFilter();o.type=type;o.frequency.setValueAtTime(f,t);if(f2)o.frequency.exponentialRampToValueAtTime(f2,t+d);
+ fl.type='lowpass';fl.frequency.value=lp;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v,t+.006);g.gain.exponentialRampToValueAtTime(.0001,t+d);o.connect(fl);fl.connect(g);g.connect(a.destination);o.start(t);o.stop(t+d+.02)}
+function noise(t,d,v,f=2500,q=1.2){const a=ac(),n=Math.ceil(a.sampleRate*d),b=a.createBuffer(1,n,a.sampleRate),c=b.getChannelData(0);for(let i=0;i<n;i++)c[i]=(Math.random()*2-1)*Math.pow(1-i/n,3);
+ const s=a.createBufferSource(),fl=a.createBiquadFilter(),g=a.createGain();s.buffer=b;fl.type='bandpass';fl.frequency.value=f;fl.Q.value=q;g.gain.value=v;s.connect(fl);fl.connect(g);g.connect(a.destination);s.start(t)}
+const SFX={
+ tap:t=>{noise(t,.012,.45,2200,2);noise(t+.035,.01,.25,2600,2)},knob:t=>noise(t,.008,.35,4200,3),toggle:t=>{noise(t,.02,.7,1800,1);tone(90,t,.05,.25,'sine',400)},page:t=>noise(t,.006,.18,5000,4),
+ ok:t=>{noise(t,.015,.5,1500,1);tone(110,t,.04,.2,'sine',500);tone(600,t+.03,.08,.08,'sine',1500)},bad:t=>{tone(170,t,.16,.2,'sawtooth',700);tone(170,t+.2,.16,.2,'sawtooth',700)},
+ arm:t=>{tone(440,t,.08,.12,'triangle',1500);tone(440,t+.14,.08,.12,'triangle',1500)},
+ caution:t=>{tone(700,t,.18,.14,'triangle',1800);tone(560,t+.2,.26,.14,'triangle',1800)},warning:t=>{for(let i=0;i<6;i++)tone(i%2?420:560,t+i*.13,.12,.15,'square',1400)},
+ lost:t=>tone(520,t,.45,.12,'sine',1500,260),back:t=>tone(300,t,.35,.12,'sine',1500,600)};
+const play=k=>SFX[k](ac().currentTime+.01);
+// archivos: mismos nombres que js/voz.js (VOZ_F + VALT)
+const NAMES={bingo:['bingo','Bingo!'],altitude:['altitude','Altitude!'],fuel_low:['fuel_low','Fuel Low!'],pull_up:['pull_up','Pull up! Pull up!'],over_g:['over_g'],stall:['stall'],wheels:['wheels'],fuel_range:['fuel_range'],caution:['caution','deedle_deedle'],warning:['warning']};
+const FILE={};
+async function probe(k){for(const b of NAMES[k])for(const e of['mp3','ogg','wav']){const s='voz/'+encodeURIComponent(b)+'.'+e;try{if((await fetch(s,{method:'HEAD',cache:'no-store'})).ok)return FILE[k]=s}catch(x){}}FILE[k]=false}
+const pf=s=>new Promise(r=>{const a=new Audio(s);a.onended=()=>r(true);a.onerror=()=>r(false);a.play().catch(()=>r(false))});
+const say=t=>new Promise(r=>{try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=.95;u.pitch=.9;const v=speechSynthesis.getVoices().find(v=>/en[-_]US/i.test(v.lang));if(v)u.voice=v;u.onend=u.onerror=()=>r();speechSynthesis.speak(u);setTimeout(r,4000)}catch(e){r()}});
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
+async function alert(k,red,txt){const tk=red?'warning':'caution';if(FILE[tk])await pf(FILE[tk]);else{play(tk);await wait(red?450:500)}if(!(FILE[k]&&await pf(FILE[k])))await say(txt)}
+const add=(id,t,sub,fn)=>{const b=document.createElement('button');b.innerHTML=t+'<small>'+sub+'</small>';b.onclick=fn;document.getElementById(id).append(b);return b};
+add('mec','OSB','pulsador que baja y vuelve',()=>play('tap'));add('mec','PERILLA','muesca (BRT / CONT / COLOR)',()=>play('knob'));
+add('mec','INTERRUPTOR','palanca BKGD',()=>play('toggle'));add('mec','CAMBIO DE PÁGINA','tic',()=>play('page'));
+add('key','TECLA CONFIRMADA','relé + tono bajito',()=>play('ok'));add('key','TECLA RECHAZADA','zumbido grave doble',()=>play('bad'));add('key','ARMADO','ENG / JETT, primer toque',()=>play('arm'));
+const W=[['bingo','BINGO',0,'Bingo, bingo'],['fuel_low','FUEL LO',0,'Fuel low'],['fuel_range','FUEL RNG',0,'Fuel range'],['wheels','WHEELS',0,'Wheels'],
+ ['pull_up','PULL UP',1,'Pull up, pull up'],['altitude','ALTITUDE',1,'Altitude, altitude'],['over_g','OVER G',1,'Over G'],['stall','STALL',1,'Stall']];
+(async()=>{await Promise.all(Object.keys(NAMES).map(probe));
+ const src=k=>FILE[k]?decodeURIComponent(FILE[k].slice(4)):'voz sintética';
+ for(const[k,n,red,txt]of W)add('warn',n+(red?' (rojo)':' (ámbar)'),(red?'tono de peligro':'tono: '+(FILE.caution?src('caution'):'sintetizado'))+' + '+src(k)+(red?' · repite cada 5 s':' · una vez'),()=>alert(k,red,txt));
+ add('con','SIN DATOS','tono que baja',()=>play('lost'));add('con','DATOS DE VUELTA','tono que sube',()=>play('back'));
+ for(const f of['RWR','f18_passing'])add('sin',f+'.mp3','no lo usa el panel',()=>pf('voz/'+f+'.mp3'))})();
+</script>
+</body></html>

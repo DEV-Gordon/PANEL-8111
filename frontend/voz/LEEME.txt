@@ -1,0 +1,31 @@
+VOCES DE AVISO DEL PANEL 8111
+=============================
+
+Pon aquí tus archivos de voz. Cada uno con este nombre exacto (minúsculas), en .mp3, .ogg o .wav:
+
+  bingo        → aviso BINGO (combustible en el mínimo o no alcanza a la base propia con bingo)
+  altitude     → aviso ALTITUDE (cerca del suelo, tren arriba, bajando)
+  pull_up      → aviso PULL UP (menos de 5 s para el suelo al ritmo de bajada)
+  over_g       → aviso OVER G (más de 8,5 G o menos de -3 G)
+  stall        → aviso STALL (AoA > 22° a poca velocidad)
+  wheels       → aviso WHEELS (aproximando a pista propia con el tren arriba)
+  fuel_low     → aviso FUEL LO (menos del 15 %)
+  fuel_range   → aviso FUEL RNG (no llegas al destino con el consumo actual)
+
+Opcionales (tono antes de la voz; si no están, suena el tono sintetizado del panel):
+
+  caution      → antes de los avisos ámbar (WHEELS, FUEL LO, BINGO, FUEL RNG)
+  warning      → antes de los avisos rojos (OVER G, STALL, ALTITUDE)
+
+También sirven los nombres que ya estaban: "Bingo!", "Altitude!", "Fuel Low!", "Pull up! Pull up!",
+"deedle_deedle" (= caution, tono de master caution del F/A-18) (lista VALT en js/voz.js).
+
+Ejemplo: voz/bingo.mp3, voz/altitude.wav, voz/caution.ogg
+
+Si falta una voz, la tablet la dice con su voz sintética en inglés.
+Los avisos rojos se repiten cada 5 s mientras duren; los ámbar suenan una vez.
+El panel busca los archivos al cargar: después de copiarlos, toca ↻ en la tablet.
+Botón de globo en el pie = voces sí/no (los tonos siguen). Altavoz del pie = todo mudo.
+En DEMO no suena ningún aviso.
+
+Sin uso por ahora: RWR.mp3 (el 8111 no avisa cuando te ilumina un radar) y f18_passing.mp3.

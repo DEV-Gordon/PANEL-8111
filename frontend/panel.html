@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<title>Panel 8111</title>
+<meta name="claude:search" content="Maqueta de un panel de cabina para tablet en horizontal, con dos pantallas multifunción estilo caza: mapa táctico a color, HSI de navegación, datos de vuelo, motor, combustible y sistemas. Los botones alrededor de cada pantalla cambian de página, escala y base de navegación, las perillas cambian brillo, contraste y color, y los botones de abajo del MFD derecho mandan tren, flaps, aerofrenos, motor y tanques al juego. Aspecto de MFD real: fondo negro, verde fósforo y letra monoespaciada. Todos los datos son simulados.">
+<link rel="stylesheet" href="css/panel.css?v=64">
+</head>
+<body>
+<main>
+ <section class="mfds"><div class="mfd" id="L"></div><div class="mfd" id="R"></div></section>
+ <section class="franja"><div class="fr" id="MIS"><h3>MSN<span></span></h3><ul></ul></div><div class="fr" id="HUD"><h3>HUD MSG<span></span></h3><ul></ul></div></section>
+</main>
+<footer><span class="note" title="DEMO · datos simulados (sin backend)"><span>DEMO</span></span><span id="log"></span><button id="rl" type="button" aria-label="Recargar el panel" title="Recargar el panel (sigue en pantalla completa)"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M13.5 8a5.5 5.5 0 1 1-1.6-3.9"/><path d="M12.5 1.5v3h-3"/></svg></button><button id="en" class="off" type="button"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="5.8"/><path d="M8 .8v3M8 12.2v3M.8 8h3M12.2 8h3"/><path class="sl" d="M2.5 13.5l11-11"/></svg></button><button id="vz" type="button" aria-label="Voces" title="Voces de aviso (tocar para activar o desactivar)"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 3.5h11v7h-6l-3 2.5v-2.5h-2z"/><path class="off" d="M2 14L14 2"/></svg></button><button id="snd" type="button" aria-label="Sonido" title="Sonido (tocar para silenciar)"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h3l4-3v10l-4-3H2z"/><path class="on" d="M11.5 5.5a3.5 3.5 0 0 1 0 5M13.5 3.5a6.5 6.5 0 0 1 0 9"/><path class="off" d="M11.5 6l4 4M15.5 6l-4 4"/></svg></button><button id="frb" type="button" aria-label="Mostrar u ocultar la franja" title="Mostrar u ocultar MSN / HUD MSG"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><rect x="1.5" y="2.5" width="13" height="11" rx="1"/><path d="M1.5 10h13"/></svg></button><button id="lay" type="button" aria-label="Distribución de páginas" title="Elegir las páginas de cada MFD"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><rect x="1.5" y="1.5" width="5" height="5"/><rect x="9.5" y="1.5" width="5" height="5"/><rect x="1.5" y="9.5" width="5" height="5"/><path d="M12 9v6M9 12h6"/></svg></button><button id="ky" type="button" aria-label="Teclas del juego" title="Teclas del juego"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3.5" width="14" height="9" rx="1.2"/><path d="M4 6.5h.01M6.7 6.5h.01M9.3 6.5h.01M12 6.5h.01M5 9.8h6"/></svg></button><button id="sw" type="button" aria-label="Intercambiar MFD" title="Intercambiar MFD"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 5h12M10.5 2l3 3-3 3M14.5 11h-12M5.5 8l-3 3 3 3"/></svg></button><select id="lg" aria-label="Idioma"><option value="es">Español</option><option value="en">English</option></select><button id="fs" type="button" aria-label="Pantalla completa" title="Pantalla completa"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M1.5 5.5v-4h4M10.5 1.5h4v4M14.5 10.5v4h-4M5.5 14.5h-4v-4"/></svg></button></footer>
+<script src="js/idioma.js?v=64"></script>
+<script src="js/base.js?v=64"></script>
+<script src="js/sim.js?v=64"></script>
+<script src="js/actitud.js?v=64"></script>
+<script src="js/registro.js?v=64"></script>
+<script src="js/controles.js?v=64"></script>
+<script src="js/pantalla.js?v=64"></script>
+<script src="js/paginas/comun.js?v=64"></script>
+<script src="js/paginas/mapa.js?v=64"></script>
+<script src="js/paginas/hsi.js?v=64"></script>
+<script src="js/paginas/vuelo.js?v=64"></script>
+<script src="js/paginas/motor.js?v=64"></script>
+<script src="js/paginas/comb.js?v=64"></script>
+<script src="js/paginas/sist.js?v=64"></script>
+<script src="js/paginas/aterrizaje.js?v=64"></script>
+<script src="js/paginas/lista.js?v=64"></script>
+<script src="js/paginas/radar.js?v=64"></script>
+<script src="js/avisos.js?v=64"></script>
+<script src="js/datos.js?v=64"></script>
+<script src="js/franja.js?v=64"></script>
+<script src="js/menu.js?v=64"></script>
+<script src="js/pin.js?v=64"></script>
+<script src="js/macros.js?v=64"></script>
+<script src="js/teclas.js?v=64"></script>
+<script src="js/voz.js?v=64"></script>
+<script src="js/main.js?v=64"></script>
+</body>
+</html>

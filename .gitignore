@@ -1,0 +1,21 @@
+.venv/
+__pycache__/
+*.pyc
+
+# de cada usuario: PIN, teclas y vuelos grabados
+acceso.json
+config.json
+config.tmp
+grabaciones/
+
+# voces: cada uno pone las suyas (ver frontend/voz/LEEME.txt)
+frontend/voz/*
+!frontend/voz/LEEME.txt
+
+# notas y material privado del autor
+privado/
+conversacion/
+CLAUDE.md
+.claude/
+mejoras.txt
+plan_mejoras.md

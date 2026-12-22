@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<title>Panel 8111</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/icon-192.png">
+<meta name="theme-color" content="#0c0d0c">
+<meta name="mobile-web-app-capable" content="yes">
+<!-- Marco: el panel va dentro (panel.html). La pantalla completa es de este marco, así el botón ↻ del panel
+     puede recargarlo sin salir de pantalla completa. Los parámetros (?L=ATERR&R=MOTOR) pasan al panel. -->
+<style>html,body{margin:0;height:100%;background:#0c0d0c;overflow:hidden}iframe{display:block;border:0;width:100vw;height:100dvh}</style>
+</head>
+<body>
+<iframe id="panel" title="Panel 8111" allow="fullscreen; screen-wake-lock; autoplay"></iframe>
+<script>document.getElementById('panel').src='panel.html'+location.search;</script>
+</body>
+</html>

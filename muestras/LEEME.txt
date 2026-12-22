@@ -1,0 +1,1 @@
+Guarda aquí respuestas reales del 8111 (state.json, indicators.json, map_obj.json, map_info.json, map.img).

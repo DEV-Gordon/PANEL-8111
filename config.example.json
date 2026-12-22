@@ -1,0 +1,63 @@
+{
+  "wt_host": "127.0.0.1",
+  "wt_port": 8111,
+  "poll_hz": 10,
+  "state_hz": 50,
+  "listen_host": "0.0.0.0",
+  "listen_port": 8080,
+  "wt_window": "War Thunder",
+  "record": true,
+  "record_dir": "grabaciones",
+  "record_keep": 20,
+  "keys": {
+    "gear": "g",
+    "flaps": "f",
+    "airbrake": "h",
+    "engine": "i",
+    "drop_tanks": "alt+o",
+    "sas": "n",
+    "wpn_ccrp": "alt+u",
+    "wpn_bay": "o",
+    "wpn_laser": "z+mouse_middle",
+    "wpn_next": "1",
+    "radar_power": "alt+r",
+    "radar_mode": "alt+b",
+    "radar_sensor": "alt+a",
+    "radar_range": "alt+q",
+    "radar_scan": "alt+d",
+    "radar_lock": "alt+f",
+    "radar_next": "alt+t",
+    "radar_acm": "alt+w",
+    "radar_el_up": "up",
+    "radar_el_down": "down",
+    "radar_esm": "",
+    "radar_iff": "",
+    "macro_1": "",
+    "macro_2": "",
+    "macro_3": "",
+    "macro_4": "",
+    "macro_5": ""
+  },
+  "macros": {
+    "macro_1": {
+      "name": "",
+      "confirm": false
+    },
+    "macro_2": {
+      "name": "",
+      "confirm": false
+    },
+    "macro_3": {
+      "name": "",
+      "confirm": false
+    },
+    "macro_4": {
+      "name": "",
+      "confirm": false
+    },
+    "macro_5": {
+      "name": "",
+      "confirm": false
+    }
+  }
+}

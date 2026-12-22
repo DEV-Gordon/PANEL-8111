@@ -1,0 +1,80 @@
+{
+   "objectives" : [
+      {
+         "primary" : true,
+         "status" : "in_progress",
+         "text" : "Protege el avión de reconocimiento en E4"
+      },
+      {
+         "primary" : true,
+         "status" : "undefined",
+         "text" : "Destruye el avión de reconocimiento en E4"
+      },
+      {
+         "primary" : true,
+         "status" : "in_progress",
+         "text" : "Cubre a los bombarderos en F2"
+      },
+      {
+         "primary" : true,
+         "status" : "undefined",
+         "text" : "Destruye los bombarderos enemigos en F2"
+      },
+      {
+         "primary" : true,
+         "status" : "undefined",
+         "text" : "Cubre a los bombarderos en C5"
+      },
+      {
+         "primary" : true,
+         "status" : "in_progress",
+         "text" : "Destruye los bombarderos enemigos en C5"
+      },
+      {
+         "primary" : true,
+         "status" : "undefined",
+         "text" : "Protege el convoy en  H3"
+      },
+      {
+         "primary" : true,
+         "status" : "in_progress",
+         "text" : "Destruye el convoy en H3"
+      },
+      {
+         "primary" : true,
+         "status" : "in_progress",
+         "text" : "Protege el convoy en  A3"
+      },
+      {
+         "primary" : true,
+         "status" : "undefined",
+         "text" : "Destruye el convoy en A3"
+      },
+      {
+         "primary" : true,
+         "status" : "in_progress",
+         "text" : "Protege a los atacantes aliados en F5"
+      },
+      {
+         "primary" : true,
+         "status" : "undefined",
+         "text" : "Destruye los atacantes enemigos en F5"
+      },
+      {
+         "primary" : true,
+         "status" : "undefined",
+         "text" : "Protege a los atacantes aliados en C3"
+      },
+      {
+         "primary" : true,
+         "status" : "in_progress",
+         "text" : "Destruye los atacantes enemigos en C3"
+      },
+      {
+         "primary" : true,
+         "status" : "in_progress",
+         "text" : "Protege el convoy en  A3"
+      }
+   ],
+   "status" : "running"
+}
